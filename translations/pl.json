@@ -1,0 +1,14 @@
+{
+	"LOADING": "Ładowanie...",
+	"ERROR": "Błąd",
+	"NO_CREDENTIALS": "Brak danych logowania. Ustaw email i hasło w konfiguracji.",
+	"NO_SUBJECTS": "Brak przedmiotów do wyświetlenia",
+	"NO_LESSONS": "Brak lekcji na dziś",
+	"KINDERGARTEN_NO_PLAN": "Przedszkole - plan niedostępny w API",
+	"NO_API_ACCESS": "Plan niedostępny",
+	"SUBJECT": "Przedmiot",
+	"TEACHER": "Nauczyciel",
+	"CODE": "Kod",
+	"TIME": "Godzina"
+}
+

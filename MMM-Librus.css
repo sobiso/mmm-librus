@@ -1,0 +1,166 @@
+/* MMM-Librus Styles */
+
+.mmm-librus-wrapper {
+	color: #fff;
+}
+
+/* Container for multiple children side by side */
+.librus-children-container {
+	display: flex;
+	flex-direction: row;
+	gap: 30px;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+.librus-child-wrapper {
+	flex: 1;
+	min-width: 300px;
+	max-width: 500px;
+}
+
+.librus-student-name {
+	font-size: 1.2em;
+	font-weight: bold;
+	text-align: center;
+	margin-bottom: 10px;
+	padding: 8px;
+	background: rgba(255, 255, 255, 0.1);
+	border-radius: 5px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.librus-table {
+	border-spacing: 0;
+	border-collapse: separate;
+	width: 100%;
+}
+
+.librus-table th {
+	text-align: left;
+	padding: 5px 10px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+	font-weight: bold;
+	text-transform: uppercase;
+	font-size: 0.75em;
+	letter-spacing: 1px;
+}
+
+.librus-table td {
+	padding: 8px 10px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.librus-table tr:last-child td {
+	border-bottom: none;
+}
+
+.librus-table .subject-name {
+	min-width: 150px;
+	font-weight: 500;
+}
+
+.librus-table .subject-teacher {
+	min-width: 120px;
+	opacity: 0.8;
+}
+
+.librus-table .subject-code {
+	text-align: center;
+	min-width: 60px;
+	font-weight: bold;
+	opacity: 0.9;
+}
+
+/* Hover effect */
+.librus-table tr:hover td {
+	background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Fade effect */
+.librus-table tr {
+	transition: opacity 0.3s ease-in-out;
+}
+
+/* Small table variant */
+.librus-table.small {
+	font-size: 0.85em;
+}
+
+.librus-table.small th,
+.librus-table.small td {
+	padding: 5px 8px;
+}
+
+/* Medium table variant */
+.librus-table.medium {
+	font-size: 1em;
+}
+
+/* Large table variant */
+.librus-table.large {
+	font-size: 1.15em;
+}
+
+.librus-table.large th,
+.librus-table.large td {
+	padding: 10px 15px;
+}
+
+/* Loading and error states */
+.mmm-librus-wrapper.dimmed {
+	opacity: 0.6;
+}
+
+.mmm-librus-wrapper .loading,
+.mmm-librus-wrapper .error {
+	text-align: center;
+	padding: 20px;
+}
+
+/* Colored variant */
+.mmm-librus-wrapper.colored .subject-name {
+	color: #88ccff;
+}
+
+.mmm-librus-wrapper.colored .subject-teacher {
+	color: #ffcc88;
+}
+
+.mmm-librus-wrapper.colored .subject-code {
+	color: #88ff88;
+}
+
+/* Lesson specific styles */
+.lesson-canceled {
+	opacity: 0.5;
+	text-decoration: line-through;
+}
+
+.lesson-substitution {
+	color: #ffaa00;
+	font-style: italic;
+}
+
+.lesson-time {
+	font-family: monospace;
+	white-space: nowrap;
+}
+
+/* Animation */
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(-10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.librus-table tr {
+	animation: fadeIn 0.5s ease-in-out;
+}
+

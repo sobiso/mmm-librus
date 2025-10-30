@@ -1,0 +1,14 @@
+{
+	"LOADING": "Loading...",
+	"ERROR": "Error",
+	"NO_CREDENTIALS": "No credentials provided. Set email and password in configuration.",
+	"NO_SUBJECTS": "No subjects to display",
+	"NO_LESSONS": "No lessons today",
+	"KINDERGARTEN_NO_PLAN": "Kindergarten - schedule not available in API",
+	"NO_API_ACCESS": "Schedule not available",
+	"SUBJECT": "Subject",
+	"TEACHER": "Teacher",
+	"CODE": "Code",
+	"TIME": "Time"
+}
+
